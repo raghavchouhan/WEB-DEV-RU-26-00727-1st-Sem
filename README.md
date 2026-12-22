@@ -36,12 +36,12 @@ Five browser-based practicals from the first semester at **Rungta International 
 │   ├── index.html
 │   ├── style.css
 │   ├── college-logo.png
-│   └── Output_Screenshot.png
+│   └── Screenshot3.png
 ├── Unit-4/
 │   ├── index.html
 │   ├── style.css
 │   ├── script.js
-│   └── Output_Screenshot.png
+│   └── Screenshot 4.png
 └── portfolio/
     ├── index.html
     ├── style.css
@@ -49,7 +49,7 @@ Five browser-based practicals from the first semester at **Rungta International 
     ├── student.json
     ├── profile.jpeg
     ├── Raghav_Chouhan_CV.docx
-    └── Output_Screenshot.png
+    └── Screenshot 5.png
 ~~~
 
 ## Run locally

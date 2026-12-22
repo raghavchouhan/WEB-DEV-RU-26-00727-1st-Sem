@@ -12,11 +12,11 @@ Five browser-based practicals from the first semester at **Rungta International 
 
 | Unit | Practical | What it covers | Output |
 | :--- | :--- | :--- | :--- |
-| [01](Unit-1/index.html) | My Introduction Page | Personal profile, education, hobbies and profile links | [Screenshot](Unit-1/Output_Screenshot.png) |
-| [02](Unit-2/registration.html) | Student Registration Form | Form controls, required fields and a student table | [Screenshot](Unit-2/Output_Screenshot.png) |
-| [03](Unit-3/index.html) | My College Webpage | College navigation, welcome section and course boxes | [Screenshot](Unit-3/Output_Screenshot.png) |
-| [04](Unit-4/index.html) | Simple Calculator | Four arithmetic operations with JavaScript | [Screenshot](Unit-4/Output_Screenshot.png) |
-| [05](portfolio/index.html) | Personal Portfolio | Profile, projects, achievements, credentials and contact links | [Screenshot](portfolio/Output_Screenshot.png) |
+| [01](UNIT-1/index.html) | My Introduction Page | Personal profile, education, hobbies and profile links | [Screenshot](UNIT-1/Output_Screenshot.png) |
+| [02](UNIT-2/registration.html) | Student Registration Form | Form controls, required fields and a student table | [Screenshot](UNIT-2/Output_Screenshot.png) |
+| [03](UNIT-3/index.html) | My College Webpage | College navigation, welcome section and course boxes | [Screenshot](UNIT-3/Screenshot3.png) |
+| [04](UNIT-4/index.html) | Simple Calculator | Four arithmetic operations with JavaScript | [Screenshot](UNIT-4/Screenshot-4.png) |
+| [05](UNIT-5/index.html) | Personal Portfolio | Profile, projects, achievements, credentials and contact links | [Screenshot](UNIT-5/Screenshot-5.png) |
 
 ## Repository structure
 
@@ -76,7 +76,7 @@ The final practical brings the semester's work together in a personal site.
 - A downloadable Word CV
 - Responsive layouts for smaller screens
 
-[View portfolio screenshot](portfolio/Output_Screenshot.png) · [Download CV](portfolio/Raghav_Chouhan_CV.docx)
+[View portfolio screenshot](UNIT-5/Screenshot-5.png) · [Download CV](UNIT-5/Raghav_Chouhan_CV.docx)
 
 ## Technologies
 

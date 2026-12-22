@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #eeeae2;
+      color: #292d29;
+      font-family: Arial, sans-serif;
+      line-height: 1.5;
+    }
+    main {
+      max-width: 800px;
+      margin: 34px auto;
+      background: #fffdf7;
+      padding: 30px 38px;
+      border: 1px solid #d5cfc3;
+      border-top: 5px solid #315b46;
+    }
+    header {
+      border-bottom: 1px solid #b9b5a8;
+      padding-bottom: 15px;
+      margin-bottom: 20px;
+    }
+    .college {
+      color: #315b46;
+      font-size: 14px;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+      margin: 0 0 4px;
+    }
+    h1, h2 {
+      font-family: Georgia, serif;
+      font-weight: normal;
+      line-height: 1.2;
+    }
+    h1 { font-size: 36px; margin: 0 0 5px; }
+    h2 { font-size: 24px; margin: 0 0 12px; }
+    header p:last-child { margin: 0; color: #585c52; font-size: 14px; }
+    .fields {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 13px 24px;
+    }
+    label, legend { font-size: 14px; font-weight: bold; }
+    input:not([type="radio"]), select {
+      display: block;
+      width: 100%;
+      margin-top: 4px;
+      padding: 9px 10px;
+      border: 1px solid #b8b6a9;
+      border-radius: 3px;
+      background: #ffffff;
+      color: #292d29;
+      font: 15px Arial, sans-serif;
+    }
+    fieldset {
+      margin: 0;
+      padding: 3px 0 0;
+      border: 0;
+    }
+    legend { padding: 0; }
+    fieldset label {
+      display: inline-block;
+      margin: 3px 8px 0 0;
+      font-weight: normal;
+    }
+    input[type="radio"] { accent-color: #315b46; }
+    button {
+      margin-top: 19px;
+      padding: 9px 19px;
+      background: #315b46;
+      border: 1px solid #315b46;
+      border-radius: 3px;
+      color: white;
+      font: bold 15px Arial, sans-serif;
+      cursor: pointer;
+    }
+    button:hover { background: #244635; }
+    #message { color: #315b46; margin: 6px 0 0; font-size: 14px; }
+    .students {
+      margin-top: 23px;
+      border-top: 1px solid #b9b5a8;
+      padding-top: 17px;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td {
+      padding: 8px 10px;
+      text-align: left;
+      border-bottom: 1px solid #d5cfc3;
+    }
+    th { background: #e3e8db; color: #294534; }
+    @media (max-width: 620px) {
+      main { margin: 12px; padding: 20px 16px; }
+      h1 { font-size: 29px; }
+      .fields { grid-template-columns: 1fr; }
+      th, td { padding: 6px 4px; font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="college">Rungta International Skills University</p>
+      <h1>Student Registration</h1>
+      <p>Enter your details in the form below.</p>
+    </header>
+    <form id="registration">
+      <div class="fields">
+        <div>
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required>
+        </div>
+        <div>
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+        </div>
+        <div>
+          <label for="phone">Phone number</label>
+          <input id="phone" name="phone" type="tel" placeholder="Your phone number" required>
+        </div>
+        <div>
+          <label for="dob">Date of birth</label>
+          <input id="dob" name="dob" type="date" required>
+        </div>
+        <fieldset>
+          <legend>Gender</legend>
+          <label><input type="radio" name="gender" value="Male" required> Male</label>
+          <label><input type="radio" name="gender" value="Female"> Female</label>
+          <label><input type="radio" name="gender" value="Other"> Other</label>
+        </fieldset>
+        <div>
+          <label for="course">Course</label>
+          <select id="course" name="course" required>
+            <option value="">Choose a course</option>
+            <option>B.Tech Computer Science</option>
+            <option>BCA</option>
+            <option>B.Sc. Information Technology</option>
+          </select>
+        </div>
+      </div>
+      <button type="submit">Submit</button>
+      <p id="message" role="status"></p>
+    </form>
+    <section class="students">
+      <h2>Student List</h2>
+      <table>
+        <thead>
+          <tr><th scope="col">Roll no.</th><th scope="col">Name</th><th scope="col">Course</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>101</td><td>Aarav Sharma</td><td>B.Tech Computer Science</td></tr>
+          <tr><td>102</td><td>Meera Patel</td><td>BCA</td></tr>
+          <tr><td>103</td><td>Kabir Verma</td><td>B.Sc. Information Technology</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+  <script>
+    // Show a confirmation after the browser checks the required fields.
+    document.getElementById("registration").addEventListener("submit", function(event) {
+      event.preventDefault();
+      document.getElementById("message").textContent = "Registration form completed.";
+    });
+  </script>
+</body>
+</html>

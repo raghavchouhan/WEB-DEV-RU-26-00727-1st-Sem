@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raghav Chouhan | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header id="home">
+    <div class="wrap nav-wrap">
+      <a class="brand" href="#home"><span>RC</span> Raghav Chouhan</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+        <button id="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div>
+          
+          <h1 id="student-name">Raghav Chouhan</h1>
+          <p class="tagline">Learning by building.</p>
+          <p id="student-intro" class="intro">I'm a first-year Computer Science student exploring web development, Python and AI tools through hands-on projects.</p>
+          <div class="hero-links">
+            <a class="primary" href="#projects">Explore projects ↗</a>
+            <a class="secondary" href="Raghav_Chouhan_CV.docx" download>Download CV (.docx) ↓</a>
+          </div>
+        </div>
+        <div class="portrait-area">
+          <svg class="stars" viewBox="0 0 340 320" aria-hidden="true">
+            <g stroke="#e9b78c" fill="none" opacity=".55">
+              <path d="M20 81 L57 38 L108 49 L134 19 M248 32 L295 54 L319 22 M252 284 L295 263 L324 292"/>
+            </g>
+            <g fill="#f1c795">
+              <circle cx="20" cy="81" r="2"/><circle cx="57" cy="38" r="3"/>
+              <circle cx="108" cy="49" r="2"/><circle cx="134" cy="19" r="2"/>
+              <circle cx="248" cy="32" r="2"/><circle cx="295" cy="54" r="3"/>
+              <circle cx="319" cy="22" r="2"/><circle cx="252" cy="284" r="2"/>
+              <circle cx="295" cy="263" r="3"/><circle cx="324" cy="292" r="2"/>
+            </g>
+          </svg>
+          <div class="portrait-ring"><img src="profile.jpeg" alt="Portrait of Raghav Chouhan"></div>
+        </div>
+      </div>
+    </section>
+    <div class="wrap content">
+      <div class="about-grid">
+        <section id="about" class="panel">
+          <p class="eyebrow">01 / About</p>
+          <h2>About me</h2>
+          <p>I enjoy figuring out how things work and trying ideas in code. Away from the keyboard, I like stargazing, listening to music and journaling.</p>
+        </section>
+        <section id="education" class="panel">
+          <p class="eyebrow">02 / Education</p>
+          <h2>Education</h2>
+          <h3>B.Tech Computer Science &amp; Engineering</h3>
+          <p id="university">Rungta International Skills University</p>
+          <p class="muted">1st Semester</p>
+        </section>
+      </div>
+      <section id="skills">
+        <p class="eyebrow">03 / Skills</p>
+        <h2>What I'm learning</h2>
+        <ul class="skills" id="skill-list"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>AI tools</li></ul>
+      </section>
+      <section id="projects">
+        <p class="eyebrow">04 / Projects</p>
+        <h2>Selected Projects</h2>
+        <div class="filters" aria-label="Filter projects">
+          <button data-filter="all" aria-pressed="true">All</button>
+          <button data-filter="Python" aria-pressed="false">Python</button>
+          <button data-filter="JavaScript" aria-pressed="false">JavaScript</button>
+        </div>
+        <div class="project-grid" id="project-list">
+          <article class="panel project" data-language="Python">
+            <p class="eyebrow">Python</p><h3>Digital Notes Manager</h3>
+            <p>A console app to add, search, edit and save notes using a text file.</p>
+            <a href="https://github.com/raghavchouhan/50_Digital-Notes-Management-System_RU-26-00727_1N_Raghav-Chouhan" target="_blank">View on GitHub ↗</a>
+          </article>
+          <article class="panel project" data-language="Python">
+            <p class="eyebrow">Python</p><h3>Café Billing System</h3>
+            <p>A simple billing program and one of my early Python projects.</p>
+            <a href="https://github.com/raghavchouhan/Cafe-Billing-System" target="_blank">View on GitHub ↗</a>
+          </article>
+          <article class="panel project" data-language="JavaScript">
+            <p class="eyebrow">JavaScript</p><h3>SCENE//SHIFT</h3>
+            <p>A visual storyboard studio for directing scene changes with gestures and AI suggestions.</p>
+            <a href="https://github.com/raghavchouhan/shiftspace" target="_blank">View on GitHub ↗</a>
+          </article>
+        </div>
+      </section>
+      <section id="achievements">
+        <p class="eyebrow">05 / Achievements</p>
+        <h2>Hackathons &amp; highlights</h2>
+        <article class="feature">
+          <p class="eyebrow">First place · Gandhi Hackathon</p>
+          <h3>Windows 98 Replica</h3>
+          <p>Our team recreated the retro Windows 98 experience with playful details at Meraz Techfest, IIT Bhilai.</p>
+        </article>
+        <div class="event-grid">
+          <article class="panel"><h3>Gemini Prompt Wars</h3><p class="muted">Participant</p></article>
+          <article class="panel"><h3>Smart India Hackathon 2026</h3><p class="muted">Participant</p></article>
+          <article class="panel"><h3>MLH Hacktoberfest 2026</h3><p class="muted">Participant · IIT Bhilai</p></article>
+        </div>
+      </section>
+      <section id="certifications">
+        <p class="eyebrow">06 / Certifications</p>
+        <h2>Learning credentials</h2>
+        <div class="event-grid">
+          <article class="panel"><h3>Microsoft Applied Skills</h3><p class="muted">Microsoft</p>
+          <a href="https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flearn.microsoft.com%2Fapi%2Fcredentials%2Fshare%2Fen-gb%2FRaghavChouhan-6993%2FAD3F71F0A5F80DAF%3FsharingId%3D90050EDEEB1F8538&urlhash=AGBB&mt=BwTUbklTkd6-iixMGzvuqrV706tQW-hPXWagnx2s5w_Z0HB_1-D_zC3DsKvtfFT5JEPja87WnqMMwTf0nyeCa8F3WwGlxZX9JHinr2zipLaEt5VRYB2SRAWfSDa_A3OATL6q90kVGV9fwJNC3n20QHJkU8P-JesZOl4KC9xIyIlk_JQjwwbf-e6h5tmLgrfpR9KUnBYjSAM1e2f4Sh7xlyM&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BiMIgd%2FwvT5aoPVEbWtXg0Q%3D%3D" target="_blank"><small>Verify Credential↗</small></a></article>
+          <article class="panel"><h3>McKinsey Forward Program</h3><p class="muted">McKinsey &amp; Company</p>
+          <a href="https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fwww.credly.com%2Fbadges%2F12da9da2-2520-44b2-b777-00fca5908221%2Flinked_in_profile&urlhash=JyRL&mt=XV-wO_Q_RLih1QIEAhMb5gEa1vqS1yjYR2lErGuobOWhzWQlNEKA1JSB6BWRpsAjbT3gfn2H2dXFrL1QBj0mXgIAfwROdaJi7LiYrJo5tE7RdEt6ED6U5j4VviLSDhrdMz_zgwl2ZKeuSPSNO2cSNM1mTVxSsyNHmL9AxRS4hGHR-B7FSOv-gEBt-W6EB5D6VWTkyJe9KSZDxmtY5wmANk4&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BiMIgd%2FwvT5aoPVEbWtXg0Q%3D%3D" target="_blank"><small>Verify Credential↗</small></a></article>
+          <article class="panel"><h3>Google AI Educator Series for India</h3><p class="muted">Google for Education</p>
+          <a href="https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fedu.google.accredible.com%2F0a49fa7d-3f38-4286-8856-f0ab958b2040&urlhash=tyL1&mt=7eX8CHdoAT8qoRd26I5kG4rGFybxvVzCcAjjgbdj_my_coBtFhT9EIq73sELoQW0sv8D0G9cUNkMa0_2lObmSRXzGPr12OJCCB-qsvGHxFPrOr9eZAC8_HjlG9FcZLOd8hmb_ksyk1ERoymnKp7eWM6mK7TS6QwCEocavNLv6PeWPy_VoP9H35hAPlLF&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3B9fyrhL0pQSC3EbcNMZPlmg%3D%3D" target="_blank"><small>Verify Credential↗</small></a></article>
+        </div>
+      </section>
+    </div>
+    <section id="contact" class="contact">
+      <div class="wrap contact-inner">
+        <div><p class="eyebrow">07 / Contact</p><h2>Let's connect</h2><p>Find me on GitHub or LinkedIn.</p></div>
+        <div class="contact-links">
+          <a href="https://github.com/raghavchouhan" target="_blank">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/raghavchouhan/" target="_blank">LinkedIn ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>Raghav Chouhan · Web Development Practical</footer>
+</body>
+</html>
+
